@@ -2,11 +2,11 @@
 
 # Luan Vitor d' Sá
 
-**Desenvolvedor Full Stack · AI Engineer · Entusiasta de Culinária**
+**Engenheiro de Software Full Stack · AI Agents & RAG · Arquitetura & Sistemas Corporativos**
 
 *Bahia, Brasil · Sudoeste Informática*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luan-vitor-93a50a230)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luan-vitor-sa-borges/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/laun_vitor)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:luanvitors_852@hotmail.com)
 
@@ -16,9 +16,11 @@
 
 ## Sobre mim
 
-Desenvolvedor com mais de 3 anos de experiência construindo soluções web, mobile, sistemas corporativos e agentes de Inteligência Artificial. Atuei em 18 projetos governamentais de diferentes esferas e áreas urbanismo, cultura, nota fiscal, contratos, educação e trânsito o que me deu vivência com requisitos complexos, conformidade, múltiplos stakeholders e ciclos de entrega em ambientes regulados.
+Engenheiro de Software Full Stack com mais de **4 anos de experiência** construindo sistemas corporativos de alta criticidade, plataformas web escaláveis, integrações e agentes de Inteligência Artificial.
 
-Trabalho na interseção entre produto, tecnologia e IA: de interfaces front-end e aplicativos mobile a skills e agentes autônomos em fluxos reais de trabalho.
+Atuo há **3 anos como especialista no ecossistema de gestão contratual pública (SIGC — SEMGE)** e já participei da entrega de **18 projetos governamentais** (urbanismo, cultura, NF-e, contratos, educação e trânsito), além de soluções para o mercado de **e-commerce**, **chats inteligentes** e automação de fluxos reais com **LLMs e RAG**.
+
+Bacharel em **Sistemas de Informação**, cursando **MBA em Segurança da Informação** e **Pós-graduação em Engenharia de Software**.
 
 Fora do código, sou apaixonado por culinária — cozinhar bem e programar bem compartilham o mesmo princípio: atenção ao detalhe, criatividade e paciência para acertar a receita.
 
@@ -29,29 +31,13 @@ Fora do código, sou apaixonado por culinária — cozinhar bem e programar bem 
 ## O que faço
 
 ```
-🤖  Agentes de IA         →  Criação de agentes autônomos, skills e fluxos com LLMs
-🌐  Full Stack Web        →  React, Next.js, Ruby on Rails, Java, Python
-📱  Mobile                →  React Native, práticas e padrões de apps
-🗄️  Dados & Back-end     →  SQL (geral), SQL Server, Python, APIs REST
-🏛️  Sistemas Governament. →  Urbanismo, cultura, NF-e, contratos, educação, trânsito
-🎨  UI & Produto          →  Figma, prototipação, requisitos e histórias de usuário
-🔧  Dev Tooling           →  Git, VS Code, Arduino
+🤖  IA & Agentes          →  Agentes autônomos, chats inteligentes, RAG e automações com LLMs
+⚙️  Back-end & APIs       →  PHP (Laravel 13), Python (FastAPI), Java 21 (Spring Boot), NestJS, Rails
+🌐  Front-end & Mobile    →  TypeScript, React, Next.js, React Native, Tailwind CSS, Svelte
+🗄️  Dados & Infra         →  PostgreSQL, SQL Server, Oracle, MySQL, Redis, Docker, Nginx, Azure
+🏛️  Sistemas Críticos     →  Gestão contratual (SIGC), NF-e, observabilidade e alta disponibilidade
+🦀  Tooling & Sistemas    →  Rust + Tauri 2 (CLIs, desktop local-first e servidores MCP)
 ```
-
----
-
-## Experiência em projetos governamentais
-
-Atuei no desenvolvimento de sistemas para diferentes áreas do setor público, lidando com regras de negócio complexas, integrações com órgãos reguladores e necessidade de rastreabilidade e conformidade:
-
-| Área | Contexto |
-|---|---|
-| 🏙️ Urbanismo | Sistemas de gestão territorial e licenciamento |
-| 🎭 Cultura | Plataformas de fomento e gestão cultural |
-| 🧾 Nota Fiscal | Emissão, validação e integração fiscal (NF-e) |
-| 📋 Contratos | Gestão de contratos e processos administrativos |
-| 🎓 Educação | Soluções para gestão educacional pública |
-| 🚦 Trânsito | Sistemas de controle e monitoramento viário |
 
 ---
 
@@ -59,35 +45,42 @@ Atuei no desenvolvimento de sistemas para diferentes áreas do setor público, l
 
 <div align="left">
 
+**Back-end & Sistemas**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
 **Front-end & Mobile**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_2-FFC131?style=flat-square&logo=tauri&logoColor=black)
 
-**Back-end & Dados**
+**Dados, Cloud & Infra**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=amazonaws&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure_AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-**IA & Automação**
+**IA & Qualidade**
 
 ![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=flat-square&logo=anthropic&logoColor=white)
-![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-000000?style=flat-square&logo=openai&logoColor=white)
-
-**Ferramentas**
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_%26_LLMs-000000?style=flat-square&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 </div>
 
@@ -95,10 +88,10 @@ Atuei no desenvolvimento de sistemas para diferentes áreas do setor público, l
 
 ## Atualmente
 
-- 🤖 Desenvolvendo **agentes e skills de IA** para automação de fluxos reais
-- 📱 Aplicando **React Native** em projetos mobile
-- 📐 Escrevendo **requisitos e histórias de usuário** para produtos digitais
-- ☕ Aprofundando em **Java** e arquitetura de back-end
+- 🏛️ Especialista em arquitetura e sustentação do **SIGC (SEMGE)** em produção (Laravel 13, PostgreSQL, Redis, Docker)
+- 🤖 Desenvolvendo **agentes de IA, chats inteligentes e pipelines RAG** aplicados a fluxos reais
+- 🔐 Cursando **MBA em Segurança da Informação** e **Pós-graduação em Engenharia de Software**
+- 🦀 Construindo ferramentas locais de alta performance em **Rust + Tauri 2**
 - 🍳 Testando receitas novas nos fins de semana
 
 ---
@@ -106,30 +99,27 @@ Atuei no desenvolvimento de sistemas para diferentes áreas do setor público, l
 ## Mission Control
 
 ```
-// LUAN.DEV · MISSION CONTROL · v3.3
-// STATUS: ONLINE · DISPONÍVEL
-
-// LUAN.DEV · MISSION CONTROL · v3.3
-// STATUS: ONLINE · DISPONÍVEL
+// LUAN.DEV · MISSION CONTROL · v4.0
+// STATUS: ONLINE · OPEN TO WORK
 
 ╔═══════════════════════════════════════════════════════════════╗
 ║  SISTEMAS ATIVOS           MISSÕES EM CURSO                   ║
 ║  ──────────────────        ────────────────────────────────   ║
-║  Front-end    ████████░░   ▶ Agentes de IA — skills & flows  ║
-║  IA & Agentes ████████░░   ▶ Requisitos — histórias & backlog║
-║  Gov. público █████████░   ▶ React Native — app mobile       ║
-║  Back-end     ████████░░   ✓ 18 projetos gov. concluídos     ║
-║  Mobile       ███████░░░   ◌ Java avançado — em estudo        ║
+║  Back-end/API █████████░   ▶ SIGC SEMGE — arquitetura & prod ║
+║  IA & RAG     █████████░   ▶ Agentes de IA — chats & flows   ║
+║  Front-end    ████████░░   ▶ MBA CyberSec & Pós Eng. Soft.   ║
+║  Dados/Infra  ████████░░   ▶ Ferramentas Rust + Tauri 2      ║
+║  Mobile       ███████░░░   ✓ 18 projetos gov. entregues      ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║  MÉTRICAS DE VOO           LOG DE ATIVIDADE                   ║
 ║  ──────────────────        ───────────────────────────────    ║
-║  3+  anos em produção      AGORA   → agentes de IA em prod.   ║
-║  18  projetos gov.         2024    → expandiu stack p/ LLMs   ║
-║  51  repositórios          2023    → entregou NF-e & trânsito ║
-║  10+ tecnologias           2022    → 1º deploy full stack     ║
+║  4+  anos em produção      2026    → Rust, Spring Boot & RAG  ║
+║  18  projetos gov.         2025    → Chats IA & e-commerce   ║
+║  64  repositórios          2024    → LLMs, FastAPI & Docker  ║
+║  AZ-900 · 2 Pós em curso   2023    → SIGC SEMGE & sistemas   ║
 ╠═══════════════════════════════════════════════════════════════╣
-║  BAHIA·BR · SUDOESTE INFORMÁTICA · FULL STACK + IA            ║
-║  COMBUSTÍVEL: CAFÉ · NÍVEL CRÍTICO · OPEN TO WORK             ║
+║  BAHIA·BR · FULL STACK · AI AGENTS & RAG · SISTEMAS CRÍTICOS  ║
+║  LINKEDIN: /in/luan-vitor-sa-borges · COMBUSTÍVEL: CAFÉ       ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
